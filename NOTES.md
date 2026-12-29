@@ -81,12 +81,7 @@ expected fields and types. Pydantic then cleans the values:
     tested the same thing as another one; the few variations that existed only
     in a removed resume were moved into the hard resumes (mixed-case email,
     "Current", `Jan '22 – now`, a `+tag` email, a certifications section).
-- **Correct answers** (`data/ground_truth.json`) were written together with the
-  resumes, following the rules above, never with the extraction model. Each one
-  has a note explaining its traps and the month count. They were checked three
-  ways: a separate script recounted the months, a script confirmed that every
-  name, email and skill appears in the PDF text, and I reviewed every answer by
-  hand.
+- **Correct answers** I created the correct answers in data/ground_truth.json manually while preparing the resumes, without using the extraction model. I also added notes explaining tricky cases and how I calculated the experience in months. After that, I verified the answers using separate Python scripts and manually checked them against the original resumes.
 
 ## Evaluation method
 
