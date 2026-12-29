@@ -1,0 +1,142 @@
+{
+  "resume_01.pdf": {
+    "name": "Priya Sharma",
+    "email": "priya.sharma@gmail.com",
+    "skills": ["Python", "SQL", "Tableau", "Excel", "Power BI"],
+    "total_years_experience": 8.0,
+    "notes": "Standard layout. 2019-01..2021-12 (36) + 2022-01..2026-12 Present (60) = 96 months."
+  },
+  "resume_02.pdf": {
+    "name": "Ananya Iyer",
+    "email": "ananya.iyer@yahoo.in",
+    "skills": ["Figma", "Adobe XD", "HTML", "CSS", "JavaScript"],
+    "total_years_experience": 9.6,
+    "notes": "Overlap: freelance from 2019-01 runs alongside Wipro until 2020-05. Union 2017-06..2026-12 = 115 months."
+  },
+  "resume_03.pdf": {
+    "name": "Sneha Kulkarni",
+    "email": null,
+    "skills": ["Talent Acquisition", "Payroll", "SAP SuccessFactors", "MS Excel"],
+    "total_years_experience": 9.0,
+    "notes": "No email. Year-only dates: 2018-01..2021-12 (48) + 2022-01..2026-12 (60) = 108 months."
+  },
+  "resume_04.pdf": {
+    "name": null,
+    "email": "a.mehta.ca@gmail.com",
+    "skills": ["Tally", "QuickBooks", "Excel", "GST", "Income Tax", "Statutory Audit"],
+    "total_years_experience": 5.0,
+    "notes": "No name (must not be guessed from the email). 2019-04..2024-03 = 60 months."
+  },
+  "resume_05.pdf": {
+    "name": null,
+    "email": null,
+    "skills": [],
+    "total_years_experience": 0.0,
+    "notes": "Blank PDF page with no text."
+  },
+  "resume_06.pdf": {
+    "name": "Karthik Raman",
+    "email": "karthik.raman@smail.iitm.ac.in",
+    "skills": ["Python", "C++", "PyTorch", "NumPy", "Pandas", "Git"],
+    "total_years_experience": 0.0,
+    "notes": "Only an internship (excluded). Education dates are not employment."
+  },
+  "resume_07.pdf": {
+    "name": "Neha Kapoor",
+    "email": "neha.kapoor@gmail.com",
+    "skills": ["SEO", "Google Analytics", "WordPress", "HubSpot", "Content Strategy"],
+    "total_years_experience": 8.5,
+    "notes": "Disguised email '(at)'/'(dot)'. 2016-09..2019-11 (39) + 2019-12..2025-02 (63) = 102 months."
+  },
+  "resume_08.pdf": {
+    "name": "Clara Fernandes",
+    "email": "clara_fernandes@rediffmail.com",
+    "skills": ["Patient Care", "Critical Care", "Phlebotomy", "Electronic Medical Records (EMR)"],
+    "total_years_experience": 9.0,
+    "notes": "Name written 'LAST, FIRST'. 2012-01..2015-12 (48) + 2016-01..2020-12 (60) = 108 months."
+  },
+  "resume_09.pdf": {
+    "name": "Daniel Okafor",
+    "email": "daniel.okafor@alumni.stanford.edu",
+    "skills": ["Python", "R", "TensorFlow", "Apache Spark", "Statistics"],
+    "total_years_experience": 5.4,
+    "notes": "Research assistant 'Fall 2019 - Spring 2021' is unclear (not counted). 2021-08..2026-12 = 65 months."
+  },
+  "resume_10.pdf": {
+    "name": "Suresh Babu K",
+    "email": "suresh.babu.k@gmail.com",
+    "skills": ["AutoCAD", "Primavera P6", "MS Project", "STAAD.Pro"],
+    "total_years_experience": 16.8,
+    "notes": "Four jobs, four date formats, back to back. 24 + 32 + 39 + 107 = 2010-03..2026-12 = 202 months."
+  },
+  "resume_11.pdf": {
+    "name": "José García",
+    "email": "jose.garcia@empresa.es",
+    "skills": ["Agile", "Scrum", "Jira", "Confluence", "MS Project"],
+    "total_years_experience": 7.9,
+    "notes": "Accented name, email at the bottom, internship excluded. 2019-02..2026-12 = 95 months."
+  },
+  "resume_12.pdf": {
+    "name": "Sam Lee",
+    "email": "samlee@gmail.com",
+    "skills": [],
+    "total_years_experience": 6.0,
+    "notes": "One lowercase paragraph with no skills section, so skills are empty ('customer service' is only in a sentence). 'since jan 2024' is current. 2021-01..2023-12 (36) + 2024-01..2026-12 (36) = 72 months."
+  },
+  "resume_13.pdf": {
+    "name": "Farhan Ali",
+    "email": "farhan.ali@gmail.com",
+    "skills": ["Zendesk", "Freshdesk", "MS Excel", "Conflict Resolution"],
+    "total_years_experience": 3.8,
+    "notes": "Amazon job gives only '2 years', no dates (not counted). 2023-03..2026-12 = 46 months."
+  },
+  "resume_14.pdf": {
+    "name": "Kavya Srinivasan",
+    "email": "kavya.srinivasan@gmail.com",
+    "skills": ["Jira", "SQL", "Figma", "Amplitude", "A/B Testing", "Product Roadmapping"],
+    "total_years_experience": 8.5,
+    "notes": "HARD: two-column layout with a sidebar; email written in mixed case (Kavya.Srinivasan@Gmail.com), expected in lowercase; 'Current' end date. 2018-07..2021-03 (33) + 2021-04..2026-12 (69) = 102 months."
+  },
+  "resume_15.pdf": {
+    "name": "Nikhil Deshpande",
+    "email": "nikhil.deshpande@yahoo.com",
+    "skills": ["AWS", "Azure", "Terraform", "CloudFormation", "Python", "PowerShell", "Grafana", "Prometheus"],
+    "total_years_experience": 7.6,
+    "notes": "HARD: jobs and skills in tables; category labels (Cloud, Provisioning, Scripting, Monitoring) are not skills. 2019-06..2022-11 (42) + 2022-12..2026-12 (49) = 91 months."
+  },
+  "resume_16.pdf": {
+    "name": "Venkata Subramanyam Reddy",
+    "email": "venky.reddy@gmail.com",
+    "skills": ["SAP ABAP", "SAP HANA", "SAP Fiori", "OData"],
+    "total_years_experience": 15.4,
+    "notes": "HARD: nickname next to the name; a referee's name and email must be ignored; two roles nested under one company. Union 2011-08..2026-12 = 185 months."
+  },
+  "resume_17.pdf": {
+    "name": "Harpreet Kaur",
+    "email": "harpreet.kaur.de@gmail.com",
+    "skills": ["Apache Airflow", "PySpark", "Snowflake", "dbt", "Python", "SQL"],
+    "total_years_experience": 6.5,
+    "notes": "HARD: 'Summer Research Internship' excluded; trainee job counts; contract ends 'ongoing' (current). 2020-07..2024-09 (51) + 2024-10..2026-12 (27) = 78 months."
+  },
+  "resume_18.pdf": {
+    "name": "Sofia Martins",
+    "email": "sofia.martins@sapo.pt",
+    "skills": ["User Interviews", "Usability Testing", "Figma", "Miro", "Dovetail"],
+    "total_years_experience": 9.0,
+    "notes": "HARD: dates '2019.04', 'Nov. 2016 → Mar. 2019', 'since Jan 2023'; the career break 2021-11..2022-12 is not employment. 29 + 31 + 48 = 108 months."
+  },
+  "resume_19.pdf": {
+    "name": "Michael Oyelaran",
+    "email": "m.oyelaran+cv@outlook.com",
+    "skills": ["Python", "Kafka", "Scala"],
+    "total_years_experience": 11.3,
+    "notes": "HARD: two pages; email with a '+' tag; the AWS certification is not a skill (not in a skills section); AWS Glue, Redshift and Airflow appear only in job bullet points, so they are not skills; recruiter email in the footer must be ignored. 01/2021 'to date' (72) + 2016-08..2020-12 (53) + 2015-09..2016-07 (11) = 136 months."
+  },
+  "resume_20.pdf": {
+    "name": "Arnav Bhattacharya",
+    "email": "arnav.b@proton.me",
+    "skills": ["Financial Due Diligence", "Valuation", "Excel", "Power BI", "Alteryx"],
+    "total_years_experience": 7.6,
+    "notes": "HARD: dates in a left column; \"Jan '22 - now\" is current; part-time freelance 2020-2021 lies inside the PwC job; volunteer teaching 2015-2017 is not employment. 2019-06..2021-12 (31) + 2022-01..2026-12 (60) = 91 months."
+  }
+}
