@@ -94,7 +94,7 @@ Then open `.env` and replace the placeholder with your key:
 GROQ_API_KEY=your_groq_api_key_here
 ```
 
-The `.env` file is listed in `.gitignore`, so the key is never committed.
+
 
 ## Usage
 
